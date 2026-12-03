@@ -1,0 +1,33 @@
+{
+  "name": "motionface-to-play-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Remotion recreation of the playful to play / Sandy Design Studio motion piece.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ToPlayRecreation out/to-play-recreation.mp4 --codec=h264 --crf=18",
+    "render:stills": "node scripts/render-stills.mjs",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/verify.mjs",
+    "audio": "python scripts/generate-audio.py",
+    "texture": "python scripts/generate-texture.py"
+  },
+  "dependencies": {
+    "@fontsource/archivo-black": "5.3.0",
+    "@fontsource/dm-sans": "5.3.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
